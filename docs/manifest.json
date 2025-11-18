@@ -1,0 +1,948 @@
+{
+  "repo_source": "raminpapo/talipp",
+  "repo_fingerprint": "f65d5460d61e32ea3e3ae265d3b8fc4c664b06b5",
+  "commit_sha": "f65d5460d61e32ea3e3ae265d3b8fc4c664b06b5",
+  "files_scanned": 156,
+  "docs_created": 341,
+  "bytes_written": 1107712,
+  "words_estimated": 85316,
+  "timestamps": {
+    "started": "2025-11-18T07:51:13.462258",
+    "completed": "2025-11-18T07:51:13.968529"
+  },
+  "generator_version": "1.0.0",
+  "file_map": {
+    "VERSION": {
+      "size": 6,
+      "type": "text"
+    },
+    "requirements.txt": {
+      "size": 0,
+      "type": "text"
+    },
+    "mkdocs.yml": {
+      "size": 3440,
+      "type": "text"
+    },
+    "requirements-mkdocs.txt": {
+      "size": 185,
+      "type": "text"
+    },
+    "deploy_pypi.sh": {
+      "size": 81,
+      "type": "text"
+    },
+    "generate_docs.py": {
+      "size": 35546,
+      "type": "text"
+    },
+    ".gitignore": {
+      "size": 1255,
+      "type": "text"
+    },
+    "README.md": {
+      "size": 8858,
+      "type": "text"
+    },
+    "MANIFEST.in": {
+      "size": 25,
+      "type": "text"
+    },
+    "setup.py": {
+      "size": 1540,
+      "type": "text"
+    },
+    "LICENSE": {
+      "size": 1063,
+      "type": "text"
+    },
+    "scripts/gen_ref_pages.py": {
+      "size": 1165,
+      "type": "text"
+    },
+    "talipp/ohlcv.py": {
+      "size": 6036,
+      "type": "text"
+    },
+    "talipp/__init__.py": {
+      "size": 0,
+      "type": "text"
+    },
+    "talipp/indicator_util.py": {
+      "size": 4257,
+      "type": "text"
+    },
+    "talipp/exceptions.py": {
+      "size": 113,
+      "type": "text"
+    },
+    "talipp/input.py": {
+      "size": 4756,
+      "type": "text"
+    },
+    "talipp/ma.py": {
+      "size": 4834,
+      "type": "text"
+    },
+    "talipp/indicators/STC.py": {
+      "size": 2659,
+      "type": "text"
+    },
+    "talipp/indicators/MeanDev.py": {
+      "size": 1426,
+      "type": "text"
+    },
+    "talipp/indicators/T3.py": {
+      "size": 1938,
+      "type": "text"
+    },
+    "talipp/indicators/TEMA.py": {
+      "size": 1431,
+      "type": "text"
+    },
+    "talipp/indicators/ChaikinOsc.py": {
+      "size": 2062,
+      "type": "text"
+    },
+    "talipp/indicators/CHOP.py": {
+      "size": 1676,
+      "type": "text"
+    },
+    "talipp/indicators/VWAP.py": {
+      "size": 1642,
+      "type": "text"
+    },
+    "talipp/indicators/ALMA.py": {
+      "size": 1803,
+      "type": "text"
+    },
+    "talipp/indicators/CCI.py": {
+      "size": 1593,
+      "type": "text"
+    },
+    "talipp/indicators/KST.py": {
+      "size": 3614,
+      "type": "text"
+    },
+    "talipp/indicators/ChandeKrollStop.py": {
+      "size": 2638,
+      "type": "text"
+    },
+    "talipp/indicators/ForceIndex.py": {
+      "size": 1544,
+      "type": "text"
+    },
+    "talipp/indicators/DEMA.py": {
+      "size": 1462,
+      "type": "text"
+    },
+    "talipp/indicators/StdDev.py": {
+      "size": 1298,
+      "type": "text"
+    },
+    "talipp/indicators/KAMA.py": {
+      "size": 2462,
+      "type": "text"
+    },
+    "talipp/indicators/McGinleyDynamic.py": {
+      "size": 1441,
+      "type": "text"
+    },
+    "talipp/indicators/MassIndex.py": {
+      "size": 2185,
+      "type": "text"
+    },
+    "talipp/indicators/PivotsHL.py": {
+      "size": 3712,
+      "type": "text"
+    },
+    "talipp/indicators/HMA.py": {
+      "size": 1565,
+      "type": "text"
+    },
+    "talipp/indicators/DonchianChannels.py": {
+      "size": 1890,
+      "type": "text"
+    },
+    "talipp/indicators/UO.py": {
+      "size": 2458,
+      "type": "text"
+    },
+    "talipp/indicators/TTM.py": {
+      "size": 3628,
+      "type": "text"
+    },
+    "talipp/indicators/Indicator.py": {
+      "size": 8134,
+      "type": "text"
+    },
+    "talipp/indicators/RSI.py": {
+      "size": 2375,
+      "type": "text"
+    },
+    "talipp/indicators/ZLEMA.py": {
+      "size": 1450,
+      "type": "text"
+    },
+    "talipp/indicators/ADX.py": {
+      "size": 4580,
+      "type": "text"
+    },
+    "talipp/indicators/__init__.py": {
+      "size": 3038,
+      "type": "text"
+    },
+    "talipp/indicators/AccuDist.py": {
+      "size": 1489,
+      "type": "text"
+    },
+    "talipp/indicators/SMMA.py": {
+      "size": 1359,
+      "type": "text"
+    },
+    "talipp/indicators/SMA.py": {
+      "size": 1458,
+      "type": "text"
+    },
+    "talipp/indicators/SuperTrend.py": {
+      "size": 4117,
+      "type": "text"
+    },
+    "talipp/indicators/ATR.py": {
+      "size": 1817,
+      "type": "text"
+    },
+    "talipp/indicators/DPO.py": {
+      "size": 1462,
+      "type": "text"
+    },
+    "talipp/indicators/StochRSI.py": {
+      "size": 2654,
+      "type": "text"
+    },
+    "talipp/indicators/BOP.py": {
+      "size": 1096,
+      "type": "text"
+    },
+    "talipp/indicators/KVO.py": {
+      "size": 3073,
+      "type": "text"
+    },
+    "talipp/indicators/Stoch.py": {
+      "size": 2377,
+      "type": "text"
+    },
+    "talipp/indicators/WMA.py": {
+      "size": 1416,
+      "type": "text"
+    },
+    "talipp/indicators/NATR.py": {
+      "size": 1408,
+      "type": "text"
+    },
+    "talipp/indicators/TRIX.py": {
+      "size": 1380,
+      "type": "text"
+    },
+    "talipp/indicators/KeltnerChannels.py": {
+      "size": 2517,
+      "type": "text"
+    },
+    "talipp/indicators/BB.py": {
+      "size": 2097,
+      "type": "text"
+    },
+    "talipp/indicators/Aroon.py": {
+      "size": 2008,
+      "type": "text"
+    },
+    "talipp/indicators/EMV.py": {
+      "size": 1965,
+      "type": "text"
+    },
+    "talipp/indicators/IBS.py": {
+      "size": 1233,
+      "type": "text"
+    },
+    "talipp/indicators/AO.py": {
+      "size": 1898,
+      "type": "text"
+    },
+    "talipp/indicators/ZigZag.py": {
+      "size": 4502,
+      "type": "text"
+    },
+    "talipp/indicators/ParabolicSAR.py": {
+      "size": 4844,
+      "type": "text"
+    },
+    "talipp/indicators/ROC.py": {
+      "size": 1250,
+      "type": "text"
+    },
+    "talipp/indicators/SOBV.py": {
+      "size": 1338,
+      "type": "text"
+    },
+    "talipp/indicators/MACD.py": {
+      "size": 2530,
+      "type": "text"
+    },
+    "talipp/indicators/SFX.py": {
+      "size": 2640,
+      "type": "text"
+    },
+    "talipp/indicators/TSI.py": {
+      "size": 2226,
+      "type": "text"
+    },
+    "talipp/indicators/RogersSatchell.py": {
+      "size": 1504,
+      "type": "text"
+    },
+    "talipp/indicators/OBV.py": {
+      "size": 1556,
+      "type": "text"
+    },
+    "talipp/indicators/EMA.py": {
+      "size": 1409,
+      "type": "text"
+    },
+    "talipp/indicators/VTX.py": {
+      "size": 2281,
+      "type": "text"
+    },
+    "talipp/indicators/CoppockCurve.py": {
+      "size": 1852,
+      "type": "text"
+    },
+    "talipp/indicators/Ichimoku.py": {
+      "size": 4810,
+      "type": "text"
+    },
+    "talipp/indicators/VWMA.py": {
+      "size": 1386,
+      "type": "text"
+    },
+    "talipp/indicators/Williams.py": {
+      "size": 1700,
+      "type": "text"
+    },
+    "talipp/indicators/FibonacciRetracement.py": {
+      "size": 867,
+      "type": "text"
+    },
+    "examples/draw_graph.py": {
+      "size": 2434,
+      "type": "text"
+    },
+    "examples/performance_talib.py": {
+      "size": 3283,
+      "type": "text"
+    },
+    "examples/readme_example.py": {
+      "size": 2432,
+      "type": "text"
+    },
+    "examples/binance_online.py": {
+      "size": 4388,
+      "type": "text"
+    },
+    "examples/indicators.py": {
+      "size": 3643,
+      "type": "text"
+    },
+    "examples/performance.py": {
+      "size": 982,
+      "type": "text"
+    },
+    "examples/serialization.py": {
+      "size": 499,
+      "type": "text"
+    },
+    "test/test_ZLEMA.py": {
+      "size": 813,
+      "type": "text"
+    },
+    "test/test_indicator_chaining.py": {
+      "size": 4730,
+      "type": "text"
+    },
+    "test/test_Williams.py": {
+      "size": 836,
+      "type": "text"
+    },
+    "test/test_CCI.py": {
+      "size": 809,
+      "type": "text"
+    },
+    "test/test_SOBV.py": {
+      "size": 814,
+      "type": "text"
+    },
+    "test/test_KeltnerChannels.py": {
+      "size": 1308,
+      "type": "text"
+    },
+    "test/test_HMA.py": {
+      "size": 802,
+      "type": "text"
+    },
+    "test/test_AccuDist.py": {
+      "size": 1046,
+      "type": "text"
+    },
+    "test/TalippTest.py": {
+      "size": 4839,
+      "type": "text"
+    },
+    "test/test_STC.py": {
+      "size": 847,
+      "type": "text"
+    },
+    "test/test_ForceIndex.py": {
+      "size": 842,
+      "type": "text"
+    },
+    "test/test_VWAP.py": {
+      "size": 976,
+      "type": "text"
+    },
+    "test/test_OHLCV.py": {
+      "size": 3972,
+      "type": "text"
+    },
+    "test/test_TRIX.py": {
+      "size": 812,
+      "type": "text"
+    },
+    "test/test_MassIndex.py": {
+      "size": 858,
+      "type": "text"
+    },
+    "test/test_Stoch.py": {
+      "size": 1032,
+      "type": "text"
+    },
+    "test/test_CoppockCurve.py": {
+      "size": 884,
+      "type": "text"
+    },
+    "test/test_ChaikinOsc.py": {
+      "size": 850,
+      "type": "text"
+    },
+    "test/test_KST.py": {
+      "size": 1157,
+      "type": "text"
+    },
+    "test/test_TEMA.py": {
+      "size": 812,
+      "type": "text"
+    },
+    "test/test_BB.py": {
+      "size": 1215,
+      "type": "text"
+    },
+    "test/test_DEMA.py": {
+      "size": 813,
+      "type": "text"
+    },
+    "test/test_VTX.py": {
+      "size": 1049,
+      "type": "text"
+    },
+    "test/test_ChandeKrollStop.py": {
+      "size": 1137,
+      "type": "text"
+    },
+    "test/test_input.py": {
+      "size": 4858,
+      "type": "text"
+    },
+    "test/test_CHOP.py": {
+      "size": 812,
+      "type": "text"
+    },
+    "test/test_OBV.py": {
+      "size": 794,
+      "type": "text"
+    },
+    "test/test_SMA.py": {
+      "size": 803,
+      "type": "text"
+    },
+    "test/test_KVO.py": {
+      "size": 825,
+      "type": "text"
+    },
+    "test/test_KAMA.py": {
+      "size": 837,
+      "type": "text"
+    },
+    "test/test_SFX.py": {
+      "size": 1275,
+      "type": "text"
+    },
+    "test/test_VWMA.py": {
+      "size": 809,
+      "type": "text"
+    },
+    "test/test_TTM.py": {
+      "size": 1162,
+      "type": "text"
+    },
+    "test/test_RogersSatchel.py": {
+      "size": 855,
+      "type": "text"
+    },
+    "test/test_indicator_sampling.py": {
+      "size": 1133,
+      "type": "text"
+    },
+    "test/test_TSI.py": {
+      "size": 1164,
+      "type": "text"
+    },
+    "test/test_DPO.py": {
+      "size": 804,
+      "type": "text"
+    },
+    "test/test_ParabolicSAR.py": {
+      "size": 1611,
+      "type": "text"
+    },
+    "test/test_Aroon.py": {
+      "size": 991,
+      "type": "text"
+    },
+    "test/test_StochRSI.py": {
+      "size": 1076,
+      "type": "text"
+    },
+    "test/test_EMV.py": {
+      "size": 833,
+      "type": "text"
+    },
+    "test/test_ALMA.py": {
+      "size": 848,
+      "type": "text"
+    },
+    "test/test_EMA.py": {
+      "size": 804,
+      "type": "text"
+    },
+    "test/test_SuperTrend.py": {
+      "size": 1401,
+      "type": "text"
+    },
+    "test/test_ZigZag.py": {
+      "size": 1834,
+      "type": "text"
+    },
+    "test/test_AO.py": {
+      "size": 809,
+      "type": "text"
+    },
+    "test/test_StdDev.py": {
+      "size": 819,
+      "type": "text"
+    },
+    "test/test_RSI.py": {
+      "size": 807,
+      "type": "text"
+    },
+    "test/test_IBS.py": {
+      "size": 788,
+      "type": "text"
+    },
+    "test/test_NATR.py": {
+      "size": 808,
+      "type": "text"
+    },
+    "test/test_ADX.py": {
+      "size": 1269,
+      "type": "text"
+    },
+    "test/test_McGinleyDynamic.py": {
+      "size": 864,
+      "type": "text"
+    },
+    "test/test_DonchianChannels.py": {
+      "size": 1270,
+      "type": "text"
+    },
+    "test/test_ROC.py": {
+      "size": 807,
+      "type": "text"
+    },
+    "test/test_UO.py": {
+      "size": 824,
+      "type": "text"
+    },
+    "test/test_MeanDev.py": {
+      "size": 824,
+      "type": "text"
+    },
+    "test/test_BOP.py": {
+      "size": 790,
+      "type": "text"
+    },
+    "test/test_T3.py": {
+      "size": 815,
+      "type": "text"
+    },
+    "test/test_SMMA.py": {
+      "size": 809,
+      "type": "text"
+    },
+    "test/test_WMA.py": {
+      "size": 804,
+      "type": "text"
+    },
+    "test/test_ATR.py": {
+      "size": 803,
+      "type": "text"
+    },
+    "test/test_indicator_util.py": {
+      "size": 2288,
+      "type": "text"
+    },
+    "test/test_MACD.py": {
+      "size": 1277,
+      "type": "text"
+    },
+    ".github/dependabot.yml": {
+      "size": 502,
+      "type": "text"
+    },
+    ".github/workflows/unit_testing.yml": {
+      "size": 1134,
+      "type": "text"
+    },
+    ".github/workflows/release.yml": {
+      "size": 1723,
+      "type": "text"
+    },
+    "images/SMA_20.svg": {
+      "size": 170840,
+      "type": "binary"
+    },
+    "images/StochRSI_14_3_3.svg": {
+      "size": 181590,
+      "type": "binary"
+    },
+    "images/TEMA_20.svg": {
+      "size": 171099,
+      "type": "binary"
+    }
+  },
+  "checksums": {
+    "VERSION_docs.md": "056ce167b5174963c68a42a90c7bd408b64e0c66e06bae6fbf89a2c18ee1ead6",
+    "VERSION_kw.md": "86c01f29262d909f35fb33d64ab75ba5eced316eba96cb6f0ad8981d896d1f8d",
+    "requirements.txt_docs.md": "0082cb91ed561464ab4feb101ef5de625a89692cfc487fea01bef8f193eafefd",
+    "requirements.txt_kw.md": "dc35adc575f4a371738dcc5e73de8fa4f1e304589a1253a6ce630297b2491edb",
+    "mkdocs.yml_docs.md": "6df9b396cda426d1627fc699b96cbfc83adb868cea854b39c9e3908df5a5a1ab",
+    "mkdocs.yml_kw.md": "37ce29d4686565a963ddd0dd0c4b136d6598daeddb2ee11fd3ab07fafa25aaf5",
+    "requirements-mkdocs.txt_docs.md": "d0a6234d7134b5eb3864f61b7f2510361e35e9cb1f6bdf0330344fce73e295ad",
+    "requirements-mkdocs.txt_kw.md": "3b4da3246a83d74f2ff1f95d0976b87ff003dd786b9b3145e28d5d0bf497d178",
+    "deploy_pypi.sh_docs.md": "f952210e3d3619a70739e41ddb70c2db33abdb516bbff4e34baf2c6bdedef0b7",
+    "deploy_pypi.sh_kw.md": "b650a3d09dcbecbacf3ae3523fbbfe4933e6e20178ed95b05bf1177a0f3bc887",
+    "generate_docs.py_docs.md": "f015d4a36c014669f96679288e5ff3958459ce62998c92ed00042840acbdb70e",
+    "generate_docs.py_kw.md": "5547a6f4b5941b5a2cfdda0fa2f3523867603233452979cc69618a2841d25fff",
+    ".gitignore_docs.md": "2a21f6b1ef0a25600ab5117bd86c2e69f0f7e0b74bad50c1dbb15ebf9612c5f0",
+    ".gitignore_kw.md": "bf7c8c1fd0103d5b10f77fb8c3166fb00c3cb131a3ef8db6267e13e49931fe11",
+    "README.md_docs.md": "ae285af17a14ef697fabbd6095b262207b012aebb42fc0975a7bd042c0f65e7f",
+    "README.md_kw.md": "f2fa4e64d6d7ad9b95a89137c3481c4cf161dd84d4a1648cc15684736acb712d",
+    "MANIFEST.in_docs.md": "68fa13c42080c7b40c0f2deb7b87cb0f4b529e2d1f0d1c7c89db39340ee59603",
+    "MANIFEST.in_kw.md": "26c86674c156d685d69825543991e4d2c964d0fae73bca4bd05c45dcb1becb92",
+    "setup.py_docs.md": "102326c2027de865a0f46b5829cd857c121b4926b679300636d0f26830d53cc6",
+    "setup.py_kw.md": "4ea0517fe49f3f60c7b7aa9eefc01ac7829c97de4b55d7abb5a1ba7d63338597",
+    "LICENSE_docs.md": "557c5635e2553181b4a74e639622406692cbc31198a76a991d77a4abface8bed",
+    "LICENSE_kw.md": "21730fc88152a13b54c71d30b06c111c09b5dc4b807fab859df4790599a277f3",
+    "scripts/gen_ref_pages.py_docs.md": "2eb57fc669e7b28952ed465826284519ec203cd2ecdb8fe9c5f9126b987eb329",
+    "scripts/gen_ref_pages.py_kw.md": "15969f8717f4a7f7fa2948807f97f554be14268a61b5fffd59b4caf05ca27a26",
+    "talipp/ohlcv.py_docs.md": "20dadefe63e0959793783ca728e495eab788d15fa3cdfa49abd7aa94e1033789",
+    "talipp/ohlcv.py_kw.md": "d355732b672890dd5c7c4c9514786b9c0acc4504534c6201f2e4768f66874670",
+    "talipp/__init__.py_docs.md": "d7aa0c3641a1de4671a21e744be2c3a5aafb5a9a8b8a59e1a1058ebc99e6b79c",
+    "talipp/__init__.py_kw.md": "54af928c59c2169cf997f146347d356fd513c3ff39af7c67e8db1e7c3c361036",
+    "talipp/indicator_util.py_docs.md": "e31173e7c36cc469f9b8ed1ee1ddd7cf9dd51ee579a064d2e99e19c8125d6304",
+    "talipp/indicator_util.py_kw.md": "8dac5d694cdc0c41c9b5ba03b2c82a2e672d8b02f10018489e08e003fb3ade4a",
+    "talipp/exceptions.py_docs.md": "e563c88909b020d352b70bc5d44d1c22583aea9c160d582c6d3e94e5bf8c3e39",
+    "talipp/exceptions.py_kw.md": "693de5dfb79bca90fe58339199369c097202a97db20d2ebe47dd5dc96b11bd5f",
+    "talipp/input.py_docs.md": "585a9581878a33ccfe22be71943d32ae7b987d51cdc74626e07d58ca3c88e1bd",
+    "talipp/input.py_kw.md": "e48edfc7c81b3704782dc2c90083e923949e9e156d73a0cf2df74c25442648c7",
+    "talipp/ma.py_docs.md": "f9cf3e5c341c7f0a7a3657b1d41bd0a7a9e154b7a1ff39fcfa6a8733c0512109",
+    "talipp/ma.py_kw.md": "976c445722dbc61e720c5cc6f8e153e3b348bb6a820646a557eb4175da10eb3d",
+    "talipp/indicators/STC.py_docs.md": "8c9f35fd69c7babf19e69b1190fd2db295220700d3b4b1d7532870021c59b6c5",
+    "talipp/indicators/STC.py_kw.md": "09bbb08ba775a6430234d32ef78e1851e3f8b53e2a4f260136ed6a2e726a5993",
+    "talipp/indicators/MeanDev.py_docs.md": "bbe390e8a257792a15b1762ed26ba8c01f40281af5b810d438af6689dc9fd572",
+    "talipp/indicators/MeanDev.py_kw.md": "950c69012b66f70e9a0b46756b649623e389a3275ff7dabd3c25ae8b60f65b4d",
+    "talipp/indicators/T3.py_docs.md": "7c5e2b70ca19442e54d0893d224c278107731160118ce1318c379d981157586f",
+    "talipp/indicators/T3.py_kw.md": "a87070295c5382e08e6beb00000546a868a52f21f828d6447720b1364f9d6655",
+    "talipp/indicators/TEMA.py_docs.md": "73931c0bc5b34d941663cc620055dd2c6a0cd349eadf65b1e17b595ff7e6f4e6",
+    "talipp/indicators/TEMA.py_kw.md": "bed7002c4927940e8abf43179ec6ab2dbaad9be6e724d08c0a1b56175c3f733c",
+    "talipp/indicators/ChaikinOsc.py_docs.md": "c88932c23b642b5cf5720e801da7db35e7e9a7c413cc24d10b2c8143fc1df0f6",
+    "talipp/indicators/ChaikinOsc.py_kw.md": "ac58cd6b2c7e73deab1e3a86cbff052f01cc24f0e19b7976cd8eac97bad3c537",
+    "talipp/indicators/CHOP.py_docs.md": "81c97a0ba8871c0a1e3a97155c205a74760b938a16062d29652a42fb6e1f5069",
+    "talipp/indicators/CHOP.py_kw.md": "0f8f654708f5d1923f76b2552824540bf63684fcda8f20726f30854f59b6c1cd",
+    "talipp/indicators/VWAP.py_docs.md": "e3a6a841c533c830e113ab900639f5c17f1ef5d4b6dd8e700832c7fac44760a2",
+    "talipp/indicators/VWAP.py_kw.md": "90717a8b64f74011034e76e15f9efe1d7dddac1b25c7b945050b293583f6d10b",
+    "talipp/indicators/ALMA.py_docs.md": "18f24fea285728e55dffc778a6663cce0729d0f09abffec2fada0a189a55c76b",
+    "talipp/indicators/ALMA.py_kw.md": "991fa41e464850bab5f65b5b2b6eddda3505935c4b4a17136aef4085868f6818",
+    "talipp/indicators/CCI.py_docs.md": "a068a34d55d2950ddba173a36dcffc1c7f04abca5be697a610ab78123e595bbe",
+    "talipp/indicators/CCI.py_kw.md": "8a3885b90fab7e061a34a602ebcd6b4a3100117ca4a4695b3a6ab1cc8ce3d53c",
+    "talipp/indicators/KST.py_docs.md": "54ec65298012bfc3186691d6ea8c933fa64d14f48a5a407380770d3f165ca8e1",
+    "talipp/indicators/KST.py_kw.md": "09b2386ed6985a8d1da1fd277078d0c0b692c1949a0de7fb064013dbe2fc22da",
+    "talipp/indicators/ChandeKrollStop.py_docs.md": "8f7adfd071d6d31d1133cb93311a5ba0c9859d7fb2ff1ea1303082b0c5ac43b7",
+    "talipp/indicators/ChandeKrollStop.py_kw.md": "e9678a7774f5347316fb77ef92e367b080e1a5c405c014e4122abd583ec3cd8b",
+    "talipp/indicators/ForceIndex.py_docs.md": "a88cd053e2bc45db2edcc03c7673296efec2737e37bfa5e1d1d06f8864224bbd",
+    "talipp/indicators/ForceIndex.py_kw.md": "a04eda91066aa12bc083f4330b5cc5bae8bda00d7b383be892daedbab73a2cf3",
+    "talipp/indicators/DEMA.py_docs.md": "0a24f58db8a79f02d7ddce8c912b0d996ab3d9d40b32c7947e29f1dbff821081",
+    "talipp/indicators/DEMA.py_kw.md": "d4cfb9283093c3363a93771741e2cf3610d543496971808b45c2b2960adb99c1",
+    "talipp/indicators/StdDev.py_docs.md": "b6ecf72485b11583f10b6680aa351d74942556b9af45a3ad7abc73e5952eea2a",
+    "talipp/indicators/StdDev.py_kw.md": "7cce0bec67bb56cf6f02f18b6d9a39fbc556b6be559ff1246db16e28e9999fcb",
+    "talipp/indicators/KAMA.py_docs.md": "fbe89db0cdb5290e5fa6ce51141d8125266b9829a1ac299559b09a06969a95aa",
+    "talipp/indicators/KAMA.py_kw.md": "6d3e076887d9aea34ec153771dba3e6f132f305b78b43b70e755eeab151d18bb",
+    "talipp/indicators/McGinleyDynamic.py_docs.md": "68e7263e869bd605d08bb3447672e495e8ce705fee572da28e6e0206b9ca484b",
+    "talipp/indicators/McGinleyDynamic.py_kw.md": "04caa2caa4c2688e8982e261624569046d37d0012240121a37eb78b7003adae9",
+    "talipp/indicators/MassIndex.py_docs.md": "25fe9805af85b1fa4c1a761c55f840ce955ec924dc539af8e43220a813b11b0e",
+    "talipp/indicators/MassIndex.py_kw.md": "dc62432449f49674fe7d47cd4f58a424260cf17a51910a95349da2028da7b571",
+    "talipp/indicators/PivotsHL.py_docs.md": "f1ca61e3f04c426c4171fb243eee2a2765a163291ce4168dbb73dd83743b6c9f",
+    "talipp/indicators/PivotsHL.py_kw.md": "d436a65775fcd01dc67f77b65b0540baeef7f0a44009401db5e0da5404cfe0e1",
+    "talipp/indicators/HMA.py_docs.md": "e4b55dcbcf6d75546ed1a99992e1f01e5db13207561fd17b6b033b937d5e2e6d",
+    "talipp/indicators/HMA.py_kw.md": "a7c5bbdb4921353585a4a02743cd7cedb14483b21018a2dcb518ea48a8448e0c",
+    "talipp/indicators/DonchianChannels.py_docs.md": "e4fda8981fd7aa9ac24a3cf93be746b3a12031df4d8b152253ab155b6354d484",
+    "talipp/indicators/DonchianChannels.py_kw.md": "966ab91fa6a6eb09c98ae7c7a52a1e66a4a11c0cf01d03133a67f092a6a125d7",
+    "talipp/indicators/UO.py_docs.md": "df6d85aab0c39441a8cebccc752062ebfa245f320f68df76e119cbba6de19730",
+    "talipp/indicators/UO.py_kw.md": "5fa6beb4469a50fdd526d7e27ba0bd3d03985a572e128b2a795ed9aca4da0342",
+    "talipp/indicators/TTM.py_docs.md": "6c33001d16224ea9fc5fcf27a7c3a5741c19a119d7b1efa5b34f977038482e49",
+    "talipp/indicators/TTM.py_kw.md": "42993055eea58d63ee0f67f12a56e000ea5cbd4d4ac3049acf08b7406cc556dc",
+    "talipp/indicators/Indicator.py_docs.md": "1cb8bc3414080221c105d36f368802d9103616b8ce2d05fb1f40b546dceafacb",
+    "talipp/indicators/Indicator.py_kw.md": "7edaaccfcae098fb7034bfa8cd6963d5a508033046b6399d287ff7312fc85797",
+    "talipp/indicators/RSI.py_docs.md": "f1d1b32d4308cf634047a856b6a9bda7608862cac1bd5b2f8028b396d5d6d95e",
+    "talipp/indicators/RSI.py_kw.md": "7bde3af0f57c033c52fe448d90cb1c4ae884098e4f9e2ff17620f9077fb2764b",
+    "talipp/indicators/ZLEMA.py_docs.md": "c0166b8fef571dc3005823d17b91a6546b547c95737bb0214bcf4d43930befe8",
+    "talipp/indicators/ZLEMA.py_kw.md": "36c9194f9d52a2c1ff841d368f70d051c0228e03f5ab3a2d1bd843a86e65a83d",
+    "talipp/indicators/ADX.py_docs.md": "1b21d40b1c4b91754b50733f370235705d46d8d35126036024b8b564061e6e65",
+    "talipp/indicators/ADX.py_kw.md": "13870911642ab8904855a77ef7ac2230d1ec576a8ae845fce94e5c43246dea53",
+    "talipp/indicators/__init__.py_docs.md": "1f8905025166266e8d5af527c6b7d3170d55551fcb8d05e62e2725f1ffa1e9c5",
+    "talipp/indicators/__init__.py_kw.md": "7e5f91e91b762e19553fd6e7685d7e7cdcb93d459bd5194552bc70f6261e00aa",
+    "talipp/indicators/AccuDist.py_docs.md": "8790ca705b7a2fd5a5d779c5d46fc85303ed52b2145c820835995ea2be67708f",
+    "talipp/indicators/AccuDist.py_kw.md": "25d42c76f4f589ad6e4c5f772abe038958005282615936ffb70bf6a8e6191d94",
+    "talipp/indicators/SMMA.py_docs.md": "df79cd7f4eabc662a6e6c7365b027e0dbbaaeb263efa5797549cffdcbf9eb34d",
+    "talipp/indicators/SMMA.py_kw.md": "6fc6a36915301a5f8c9736264fb2597f3a44b05070cf3ed53f71bda5db9fcf1f",
+    "talipp/indicators/SMA.py_docs.md": "fadc1a17e7cae9bba3e1a176d9cd1f3131eae7c330de4700580dd966d18e1389",
+    "talipp/indicators/SMA.py_kw.md": "1821287eb15836cdc3d031fcde861f67b50f4fbb974cb7863c1b989cfe885c77",
+    "talipp/indicators/SuperTrend.py_docs.md": "f5052ca90f716f6eb889bb7e16cce1ffdcb5689f26e0c7f8ef703c59789c217c",
+    "talipp/indicators/SuperTrend.py_kw.md": "8f4d16c32b5d53b32af47e3990b3dd725618c476ca9822c3df211ed2bb4801bf",
+    "talipp/indicators/ATR.py_docs.md": "c0c2da6bdc0b92f5247d026a255b17072feceed48555464fddbac5b8b9370978",
+    "talipp/indicators/ATR.py_kw.md": "bc147d74f88a9f244f601b3fd71da6308b29d18201debe119e59ac0e4968c0ff",
+    "talipp/indicators/DPO.py_docs.md": "ea2c29f2bf2e27ff70badf4f114ab02dcd2bfbf3f9daa20ca47d0edb322c3f9d",
+    "talipp/indicators/DPO.py_kw.md": "2bfa1c08b96c50f003008b6904190a401488cfee5bcc8b9f6ac5928c0ad2aa33",
+    "talipp/indicators/StochRSI.py_docs.md": "8f8cd74b695a3db6d9a8cb46fe72974fa7a81120fed810f69493d5ecc16efb48",
+    "talipp/indicators/StochRSI.py_kw.md": "dbfe78b3c2ff7b36df9d380a3f0fc86685e6b6bece830af1f58f02ccd4eae3f9",
+    "talipp/indicators/BOP.py_docs.md": "2d2b1ff25a5ae0546bee210329e5dcdc2f701cc0c9186a361bd12bef71e1b084",
+    "talipp/indicators/BOP.py_kw.md": "c6613bea527d40731482ed23a6b35af735af5c23296844fdeda8c8a36660823e",
+    "talipp/indicators/KVO.py_docs.md": "b7ee88489ffc07c5afaa60915dca2154910afd6a9019d2d7ff0734d4d94ef8e4",
+    "talipp/indicators/KVO.py_kw.md": "0d75ce5bc1237d4445007c310b7f97a09ab31601cce9d0e2206ffebd87193ced",
+    "talipp/indicators/Stoch.py_docs.md": "d015a05eee594e390c9513a01f72c8797d7a0190841f59cfe99917a186517daf",
+    "talipp/indicators/Stoch.py_kw.md": "ecf87263d531e27d6c6295aca0b71ea850233161f3033d0c1c311382828f135b",
+    "talipp/indicators/WMA.py_docs.md": "ba41d6746064c9c00b62b934817c5dca2f30a15d8f47da417bc70261840d899f",
+    "talipp/indicators/WMA.py_kw.md": "a7b879fef58c3f99d444d7f01ade2db3dac4ac330c0debdca382388c5f0bbf6a",
+    "talipp/indicators/NATR.py_docs.md": "1fa4a112bad43bc387a98404ddc80045f13f387075d443a86bfcc7cfa43d4bc4",
+    "talipp/indicators/NATR.py_kw.md": "b9dd45c66c38d4855fc28712a176b18648277bc9a9b6aeb93470894b5db60aa2",
+    "talipp/indicators/TRIX.py_docs.md": "b58ddcaa70418bde934f5a861ad472743bf57f9f330fd7341371273e36b8a83e",
+    "talipp/indicators/TRIX.py_kw.md": "5f3b224588dc67c582afb216e5cc5d5f8c7c5d6af3335fb39e1f3ede5980f853",
+    "talipp/indicators/KeltnerChannels.py_docs.md": "067aaa0c89703d005f3a266a97daaa24c1f078d89e4c3baba36092219fba6dfd",
+    "talipp/indicators/KeltnerChannels.py_kw.md": "fbe7c1152d34a145bd527b13913dadec09a94ceafad4d93b0f71e86302363aff",
+    "talipp/indicators/BB.py_docs.md": "b78c33198211136485643882aea4446a351d739b061caed92f8ec982fd915ea3",
+    "talipp/indicators/BB.py_kw.md": "afef9b7fe5669ce7726d949c9391e48729c6fe25ed8292c0a4d40f89d4aba16c",
+    "talipp/indicators/Aroon.py_docs.md": "73833822a2e70d6e1c3f68e2535e3da1495b43d31fac8f9db72859f57cdb28df",
+    "talipp/indicators/Aroon.py_kw.md": "9fbb19139913cf6b1845216bb55d1d098ccda6438f34284b91be3b3acfd91f0e",
+    "talipp/indicators/EMV.py_docs.md": "95a54b9e975697dd629e8a5fe037db55376874f52cd3c7d24ec7d9cc40551360",
+    "talipp/indicators/EMV.py_kw.md": "e4fe9b898ec61b6623387b3cf2e0f2907b21e75c9af124d6ef568792cb525bbe",
+    "talipp/indicators/IBS.py_docs.md": "4bef495244abf9f4b5d2131c1e2e6102127326b319dcca629b49b5a1d4409385",
+    "talipp/indicators/IBS.py_kw.md": "90582d4a35a74f7c4e490a3e4857fec3fe977e5c47dbdd0e1413580d87160a94",
+    "talipp/indicators/AO.py_docs.md": "d14c483fc58f699646c390310eeebbb9c5bfeb40f1826eff4213c0333b079b44",
+    "talipp/indicators/AO.py_kw.md": "b23b04e74cf2bb5a82c5a661d394353ad7aac6f43541efdbc9576df7540bc96c",
+    "talipp/indicators/ZigZag.py_docs.md": "ff27427c8f8823f53d5370578fc9da7ff0707defce365787932692330ac26713",
+    "talipp/indicators/ZigZag.py_kw.md": "c4c8b7e08c81f706e1ca68babc64d92122ac4f58aa568c37ead16bb816013cae",
+    "talipp/indicators/ParabolicSAR.py_docs.md": "f4d6f0618079603136eb6cb2ed235bd8afa180ffe5804aaaeee811df081611de",
+    "talipp/indicators/ParabolicSAR.py_kw.md": "1d69d7589d4d8635c0bc6ab71f0f4a06b8d6aa8653327fd0954ed0cda87fcd91",
+    "talipp/indicators/ROC.py_docs.md": "8a66e92340558b5d0a5cd270e43e718af7a6172dcae50b67400a5b014d898201",
+    "talipp/indicators/ROC.py_kw.md": "143f609f98421930c3dcf6e0063e4419db8d31179a1a0ceb037103ad554a55e1",
+    "talipp/indicators/SOBV.py_docs.md": "946dbb5f43909bd62b00b59e9c313d019af262125a1dbbdc9ded242fb3302fdd",
+    "talipp/indicators/SOBV.py_kw.md": "a371f39ea4daa946349b5bd8553207895b1d06c9824a421a7510fb65290bf77b",
+    "talipp/indicators/MACD.py_docs.md": "8c47acd2bfe9143740c71a77e848bf53fba8a67df38a3071ceae791416dbf27f",
+    "talipp/indicators/MACD.py_kw.md": "3638dd5d79204682f182cca8efe40245506773e0ee6a1c7ac9d0172794075f4b",
+    "talipp/indicators/SFX.py_docs.md": "de4c42c23ae724d19b2800f8e0724c1062229ea27c6359f90cb657ed889327f3",
+    "talipp/indicators/SFX.py_kw.md": "e551025b33e6af61ba82a387e60764f9900f1595513c67f1c7426d118135b3f7",
+    "talipp/indicators/TSI.py_docs.md": "01027c48a62e1580bf87ce68657a5e34d37310ac70ca6db1795403fcbe199bc3",
+    "talipp/indicators/TSI.py_kw.md": "d4b0574f0b4c81f017fb9fa2b93bd9bed33b8e5c24cc6e025e5d001eb30e9b90",
+    "talipp/indicators/RogersSatchell.py_docs.md": "4c30b0acc37c02fea070c6d93aac9e9056967f6a79153fdc9e2c486871d16909",
+    "talipp/indicators/RogersSatchell.py_kw.md": "a7465d50da1a9e18ed2fc896d50011448f115d90e220ce34abf8a6a1faff08b4",
+    "talipp/indicators/OBV.py_docs.md": "f6d3e5e83fd0ece616fd0fb6d7f3ca6efca2b81ff50b16b3c0ce90cf059a584d",
+    "talipp/indicators/OBV.py_kw.md": "1a61ec32f1d5f3a79b0b08bc53c62cb84051a90acde6676c41079cd2e3776747",
+    "talipp/indicators/EMA.py_docs.md": "0e2e23694c4b3b2e55058ebd13dfffa5ad03776fe79f863e5cc3a632117b6d42",
+    "talipp/indicators/EMA.py_kw.md": "8d89cce1419dff409d29c3956c92e351f2f61802067017da94b03a9ec8fbebd1",
+    "talipp/indicators/VTX.py_docs.md": "70e7675a38a82d31edb15674b93e4a78fed2cbad6cdd62cce7d051b8c638e0e6",
+    "talipp/indicators/VTX.py_kw.md": "b785b91ccd062470fb870082ef7f8b9e88a5f44e3ae1b543830b1a10277551c7",
+    "talipp/indicators/CoppockCurve.py_docs.md": "023268c83cb7a12f18439e48b2f1f8bc1eb8246820d048ddabe3f36ce1cb525b",
+    "talipp/indicators/CoppockCurve.py_kw.md": "97657a092e427a4cefb69a16b38c0e49a6112580ae1d9460ad49cde0961054e9",
+    "talipp/indicators/Ichimoku.py_docs.md": "79b59c959e49a7f47e660ac83ff7a65ee9990277783f35a8e5c293c3aafb7743",
+    "talipp/indicators/Ichimoku.py_kw.md": "38f4eb37741b63737725e732aecd1a971c217e9e16cbbfcf37969ca6f7c9c5a3",
+    "talipp/indicators/VWMA.py_docs.md": "c2296103f49c743760fdbb72e83c60ce0542662a348be92a8399d6aab6bae7d6",
+    "talipp/indicators/VWMA.py_kw.md": "53ce4e901de4a394c46448c001f3c84aad06fd606f031f35e3b67049de8708e6",
+    "talipp/indicators/Williams.py_docs.md": "77a9a02e15162c26c4e4b5393130320b3854ccbac7e7d036da78ddb39b815511",
+    "talipp/indicators/Williams.py_kw.md": "63d5ea994240832a6222f5d601c845e2b55f8e3c07b1d2c6ea112cbe427879d0",
+    "talipp/indicators/FibonacciRetracement.py_docs.md": "224446945ef793442bd044f509c4ced17364a1fa7853529eb7d7f3f0e7afddf4",
+    "talipp/indicators/FibonacciRetracement.py_kw.md": "49d79a84dffdab6f97f9408aa916c8783942935084825c742b303600833e97db",
+    "examples/draw_graph.py_docs.md": "80d57eef8ae71a44b0e35f8de849419b6679bbcf03ff74dea9dd0818e5035750",
+    "examples/draw_graph.py_kw.md": "e63eb09ddb3f850693e024c6a0dfad3fe4b6127742404547d5b9bc5a7ea680bf",
+    "examples/performance_talib.py_docs.md": "f3d0b263c9eb6cd03fe44a99f64dab1c86dcdca6f33f25e042cdb430a61bd4e6",
+    "examples/performance_talib.py_kw.md": "84a51cbf67351c9cec9810a3382214460f60d48133830f5df7d46358a0fc1560",
+    "examples/readme_example.py_docs.md": "9aedde054c475befbddb2650d19afcab10850f980e56144d374bc4a917e1a5c9",
+    "examples/readme_example.py_kw.md": "9d2647605b700f5fbd678df825f910a25c8f37ca61628ccff32b1bea9d19e207",
+    "examples/binance_online.py_docs.md": "2c5a82a79954f3494f523de40bcb78b8bf14d6359e6fec2225f0cd082c458bf6",
+    "examples/binance_online.py_kw.md": "0d198aa243b8d7a62593c49c996ed7a0e8860a7a8e3849ca61f342f6c341a1b4",
+    "examples/indicators.py_docs.md": "31a39bb3dbc993a7f6daf9caad34faaeec04c24d3595cdc499e73d02bf0f58cb",
+    "examples/indicators.py_kw.md": "4d4f9af7c85dc56b777c9be56a77aa0ad91746b91ea1dbc59422de87b7e73698",
+    "examples/performance.py_docs.md": "99d806dc15f157cb246bd09b35f4275c6d3b690e9e7073f6350e3a04d64ef459",
+    "examples/performance.py_kw.md": "29e8a69f9c7e15f2b1e06386b6a62e6dcba92372c4d97b676d74f2d6998b23e6",
+    "examples/serialization.py_docs.md": "a758671baaf16cf795248570b92ac322d6272a54acfce8aaf0586f2713d56a99",
+    "examples/serialization.py_kw.md": "ed555c81cbc447350c8f2d7bc89642420f96f401e7d0dceea31943c5a90bb3b2",
+    "test/test_ZLEMA.py_docs.md": "ec737c03957dafb92f4c5376379264d3e6b0e48b2475589a9b1c49d6735d0d27",
+    "test/test_ZLEMA.py_kw.md": "9e1e643d20bd5d325ac63578781004e216d22f34f57a8c870d800fed8d7dd6e4",
+    "test/test_indicator_chaining.py_docs.md": "dda9005b873499c77b38e272db8ce3d513fc8d79fa53caca522075598fe66a63",
+    "test/test_indicator_chaining.py_kw.md": "ad399ebb1912bc28d0fe98f2f039f4abe545c423e74a2626423b1ee4f08ad23d",
+    "test/test_Williams.py_docs.md": "f40703d0244963edd69e433252a71b47c501d9bc86a0353e45dfc41b20c616d8",
+    "test/test_Williams.py_kw.md": "10093e85277924af3b90737d54d8ba02005ecc57cd35d4353df54824885d5775",
+    "test/test_CCI.py_docs.md": "c93411a95a75b2725b0cc85c54c6e1915c5c6a6ad0615940cacd32b832b89f94",
+    "test/test_CCI.py_kw.md": "ccbd3e8426488c46501694087c854e22e41753ba260fa8ef9cfabf3320567f1c",
+    "test/test_SOBV.py_docs.md": "a8faf3ba379bca3585a09fc3516866b3a7b49f78183c098deb3968380204c580",
+    "test/test_SOBV.py_kw.md": "3aa3fba367383bff98f2ce4b3ec3d0d230ac3bb4039e8462633848d0ad466fff",
+    "test/test_KeltnerChannels.py_docs.md": "98a8d23b8923663a9a77f256c5e69a51680b973ca0473932b94c15a56807fe05",
+    "test/test_KeltnerChannels.py_kw.md": "4ba887f0ade7e3c55322d0277d491406b344641e21adc020e3a71b84f8a09375",
+    "test/test_HMA.py_docs.md": "338b0648045740fff9bafaf2b3f22f061d9b31cc09c7103fe0c45166d0f07dcb",
+    "test/test_HMA.py_kw.md": "2d02429e196b23396743c1e3327da27dfe2ceba5e44930e4a544f74386ac0167",
+    "test/test_AccuDist.py_docs.md": "b82d899c4af2e72322a681b61b6c7f3b47860f631fa9f048e54dc68857da86d2",
+    "test/test_AccuDist.py_kw.md": "cf258c8d53dcd20c53809b8eeaa8dd7da8b0cc19b39d7dabd5243b17a3d89928",
+    "test/TalippTest.py_docs.md": "64e5fb372f048dd3a93b291cef2b98dfbc84c694ffbfe70f6d8a5734d0c884c6",
+    "test/TalippTest.py_kw.md": "eef97baeb21ab1d62fe3cdb78160322e0f0427baf996976b552a0cf79d48abab",
+    "test/test_STC.py_docs.md": "64fc14fd3f9015fd32987932f695accbdf22393c84241dd10f8de85f1e9696b1",
+    "test/test_STC.py_kw.md": "a6460c18de2ad221da233dccd0e71fd91130c0f1e92c4cc113137b235b2b47da",
+    "test/test_ForceIndex.py_docs.md": "9959ab35bea241b9a586d4fe86c584e326271b608b9c9b42c4560e69097d7419",
+    "test/test_ForceIndex.py_kw.md": "b46149f36048b38650d64bf6ba0776df6fb2af33bb83bb6a2efc7dd0a2f9e492",
+    "test/test_VWAP.py_docs.md": "4f47a3eef37f1a9fe125db656a346386502fc5caa31ff87c7760cb6aa66c5133",
+    "test/test_VWAP.py_kw.md": "0f71848b76845f4a48b25c02da54eabc31851fc6cf8fabd8ea63043d771ea31a",
+    "test/test_OHLCV.py_docs.md": "c874a19fb9a2f30fa6097d900ab47ed27e7a0bab7513cb760fedc39dcac0cb25",
+    "test/test_OHLCV.py_kw.md": "0c850755bd8c96e90dafcaba29ef0647458edaf90443a0c94255debd9e6d1dc1",
+    "test/test_TRIX.py_docs.md": "ef005d79f00af6d3327b454623bffd57b346856cc3eaeb11902199022b6c99ae",
+    "test/test_TRIX.py_kw.md": "18f31cdd6d7cb1d9963cfc65d29df1af71cee250b4cf519ebf6d9ab2d9cac28f",
+    "test/test_MassIndex.py_docs.md": "98d9444a49d4a567e318bc12beb2dcada5142f8fa2297a87519b88c5b1b8993c",
+    "test/test_MassIndex.py_kw.md": "29f61a8c4360db96ca40c581c2145ed09a579965dd817369fce07d8ec126c980",
+    "test/test_Stoch.py_docs.md": "4acc979b27cc18ca5978e6663c5b48b9598ba9f5fb054431c6ac325efadbc4df",
+    "test/test_Stoch.py_kw.md": "abff1e3afb7b677dd9610feca566c5cb5e980911fad35c13e431d264f5a2c8c5",
+    "test/test_CoppockCurve.py_docs.md": "81e5b8877b66708ae9ae4c805dabadbb0d573499067a4cf729507f1ccc4767d1",
+    "test/test_CoppockCurve.py_kw.md": "3a8ba808694bff1467715e357da78144262924c30241f4feded2cf6b39271ad2",
+    "test/test_ChaikinOsc.py_docs.md": "f076998408b37c21d47c177fac373a965447f3662ac9c7cba3e511c63ec3b5ef",
+    "test/test_ChaikinOsc.py_kw.md": "74ba31416b9ea1a2591d832fc2814c2dea13e0fa78f7311350f40e64bed063ca",
+    "test/test_KST.py_docs.md": "e9f5ef0d4abb50f7662f84751a0022a980c4327333c712b29038f1b41c5c68a4",
+    "test/test_KST.py_kw.md": "43b979de12e44098accf42f4458b127ca86a95c73ec4b0fb52721d6aaa209374",
+    "test/test_TEMA.py_docs.md": "99dd23c15222c60371e53f719a7304cf1beab2b635a13618869700ffefc6c006",
+    "test/test_TEMA.py_kw.md": "69e840ddb07fa5557d1cbf83398b392a2b493aff04c6357ab04c8601de978636",
+    "test/test_BB.py_docs.md": "5ff42ceadb302329e4cd889fb9dac57c7b0fa630d01f8e4cb97549a1952b25c7",
+    "test/test_BB.py_kw.md": "1bea04e6dfc6032b9c9fe5312f0ae3c2db07e5c333b044c978eedd3b562b0949",
+    "test/test_DEMA.py_docs.md": "992c2d4c8c9bf9b87f89f41f9516c48cfbd0fc1743a46af7244e8398c59b0195",
+    "test/test_DEMA.py_kw.md": "a1cf9c8fbe7ad436a6a12ac60ec7c6fc522d7959c26c111fa25ef0ba78cc8b38",
+    "test/test_VTX.py_docs.md": "0b45febaa263ef796ca2273e5200afd75e40e12b4626a8a2016ecb632b3134f4",
+    "test/test_VTX.py_kw.md": "8bbe3512ce9163a2d4cfc77040b6bd2c40d00730678012beb4f3f1a5a335365a",
+    "test/test_ChandeKrollStop.py_docs.md": "93971050c4b77d99e49790ca4c3a133bc48d5aa51595b89f77af2bbc596a4466",
+    "test/test_ChandeKrollStop.py_kw.md": "46606d45e046573990e2029ae4eed5d0f20d1ce04a5194169352303eca90d33a",
+    "test/test_input.py_docs.md": "23673b2d4015610e3db74648aa129f3aead6612149b2d4fb01392976e71122bd",
+    "test/test_input.py_kw.md": "a285ce54fb7f0335634c5311ed1543cc0b71eade8f2c158af1899579ddd7f50b",
+    "test/test_CHOP.py_docs.md": "84c0189e06e9a4c21a018809e637496d95381f50b11628be393b0ab85f00d597",
+    "test/test_CHOP.py_kw.md": "3d833286fb165b6c0f3da3fb11362a222e65ae9b304fb1d9a0dae8ae220c5f2f",
+    "test/test_OBV.py_docs.md": "24f7dd215c2a0d9a4a6b7d62ea945dc9b86607ef0a214a2d4b237e65792b25fb",
+    "test/test_OBV.py_kw.md": "19d1e0e017437c952ad43d8afcff802e5a3ca4d4b4481f793f16b7dbbcbb631f",
+    "test/test_SMA.py_docs.md": "92d57d21cb0b44007efd25986713aec36aaae78bd504c2b40d2263641b877901",
+    "test/test_SMA.py_kw.md": "df92d95e89f19ace02d101ea46d21844974f92264470a6861f212f7c328a77b8",
+    "test/test_KVO.py_docs.md": "75f3711304009628e56daea2dba15968b54ea0c860ef1eb6256963186a36147a",
+    "test/test_KVO.py_kw.md": "629e6b1d17eca6fb53f19c99edb20b8473d15e240928e61a79037555220e1fae",
+    "test/test_KAMA.py_docs.md": "218c193df3e24132f6eeb04c141c8fea2fe6cdb78ce9ab45d9988e43e7d802d8",
+    "test/test_KAMA.py_kw.md": "034ffda6180d194f4f46c4f0b06a772edbb7d0a39d5ba2850c3e1f37b002829b",
+    "test/test_SFX.py_docs.md": "65622cef34e4fb2b1cd72f2e8080651c79fe329387e784789ffadc6c42d43e70",
+    "test/test_SFX.py_kw.md": "6d96afa390264269fd88b407f8304dccb3a2bbc8bf50287ac8d5650db384ecb6",
+    "test/test_VWMA.py_docs.md": "72128d8cab55891c1c0097759e37f8f681444de3456906238bb3e7ab660ca789",
+    "test/test_VWMA.py_kw.md": "213ea1186a6a5175eacc241804ee953d20614e9bcda77a6a112e6060a984d356",
+    "test/test_TTM.py_docs.md": "5b2da26575bcb46e38ebf1a855f17ff4e8a917128b18f16a48694441c384cb5f",
+    "test/test_TTM.py_kw.md": "3f178f133b761fda83afac34fbd06f4ff73ad3becd5bd82e2d7d1fca062887a5",
+    "test/test_RogersSatchel.py_docs.md": "e4f78fe783cb5e725b7dd34d5bf6f67ed0ec4e3b856361cb9f1c661fd34ecca0",
+    "test/test_RogersSatchel.py_kw.md": "83e0bbaae441e441a83671675408e791e76ae6c458b6578a0acf845dee6bb17f",
+    "test/test_indicator_sampling.py_docs.md": "c52c2fe252985b703299ca98d55d5c38a9f0ae2063d45224062ed3ae43f622a2",
+    "test/test_indicator_sampling.py_kw.md": "ae5ed2a71023367e041a55ccfc04a9672e66f4945f40a20fda67e8ef57e6b349",
+    "test/test_TSI.py_docs.md": "2154eee1cb28c57a4b2aaf0af23224b450700c2ac5fe19bb5ca0b3446216664b",
+    "test/test_TSI.py_kw.md": "5582fe628d992ef6b415eebc79751a4d51198b68bdefaa98da4320f3b87b5c90",
+    "test/test_DPO.py_docs.md": "cca7dd821f217f88c0f18ec4ebe58838d7e77241e9c9419e5bcf4e1d22ad378d",
+    "test/test_DPO.py_kw.md": "9dfc188c41fba5f6866b7f692ece66f5686167d59eddab44a054884acbcc0b9b",
+    "test/test_ParabolicSAR.py_docs.md": "4097176113bb3be4850fd482b6c68449b6dda8ef7ad12b781a4c376efb4d9df4",
+    "test/test_ParabolicSAR.py_kw.md": "6ce73b24e96ed91891602757f5a6ed725f17df64ab6ca87414867379acce6683",
+    "test/test_Aroon.py_docs.md": "ce66ac9c98e3601f0d7d0f380b94b002a24cf3958279c3e48d17415fb2f92017",
+    "test/test_Aroon.py_kw.md": "afbe3dad642c6e746c4db05706e45580495b9e660e6840d910e4c36a1264b985",
+    "test/test_StochRSI.py_docs.md": "fbb53dfd1b9caf0462b901091c3037569b88e341f7a2b6bb748eec00beb966d4",
+    "test/test_StochRSI.py_kw.md": "701ef6c935c5ed25ce3b56f81567e7b96e2530ad386133aa81cde8ab596dc71a",
+    "test/test_EMV.py_docs.md": "e05cba4387b5a2f1752e336fdbb6ebfe29a755565e7240974abe9a4a76c6dae4",
+    "test/test_EMV.py_kw.md": "dab33c0c9599147a17fc66723230fc893e8c8032974cbac7b94a49615f8d34d3",
+    "test/test_ALMA.py_docs.md": "310aaebf43ca48c75dc824fab10fe37bdd79749cb1c056649dc469c9b0883ca6",
+    "test/test_ALMA.py_kw.md": "693f27ba9e8f9933f8636d332c77979b62eb01913c752a5d860e56edddfb56c9",
+    "test/test_EMA.py_docs.md": "423f6ab7030331f68cf884d514320debc2c6896bde9b0f81a34183dff6cb5639",
+    "test/test_EMA.py_kw.md": "57db53fdb12026b4841cff1557c4ece42c101d6de1836ffe11ddef5021f41467",
+    "test/test_SuperTrend.py_docs.md": "a12123130791ee3b48541a4ec2fe46779e6dabfc75eaf28e0e6af67b87075503",
+    "test/test_SuperTrend.py_kw.md": "0a0c4acf60489e0bf3ded630c8dbb7475cb9e99167075847c85d2b1c1335d23a",
+    "test/test_ZigZag.py_docs.md": "887595785d68c95e85c7cfe2b36f9729e1e5c4f1f568aa4303d4a8ae04473552",
+    "test/test_ZigZag.py_kw.md": "ef95fd4d84fb4f887edd8a65e071d045e420702975cc0df1255de093f88cf700",
+    "test/test_AO.py_docs.md": "ab9c50f8cb97e049e37eec721a7490649ecdcfe9d84a1531ccb2678361431292",
+    "test/test_AO.py_kw.md": "93c2e9324112ffd417088163e45b63653a090abb625dee24d6baea99b9470cf6",
+    "test/test_StdDev.py_docs.md": "4286e66d3203babd440a529c8a361e599511e9547503aca6074d8e90844bc3da",
+    "test/test_StdDev.py_kw.md": "d0a8c03a43b790b4d7a18405cd869aa35a6ba2a3c2854c81793dd51c7593c69c",
+    "test/test_RSI.py_docs.md": "c61092adf8ac4ad55c0d2ec2c9558b46c14e6b9ea89fb12ad7bb73ccfa767452",
+    "test/test_RSI.py_kw.md": "00036e07be627292899647b916186c6af7c88717c0419f8debfd2a592c7488c8",
+    "test/test_IBS.py_docs.md": "e66c0043819e8307a844d31e4fa1c9f24d7a6996086d76199885fa9a202a8266",
+    "test/test_IBS.py_kw.md": "67712887e587d347fd4649f120c9748d81260e6b269f4e3a598d75ce34e63ce4",
+    "test/test_NATR.py_docs.md": "2099f61e2e108d42b26a2ccac94729d82a551e5e9b4189a4b379753637b20113",
+    "test/test_NATR.py_kw.md": "853e7dc8fcdd5bf058260bec67fe6e47e7c929cedb6747e02ddde1bd33e3e4c5",
+    "test/test_ADX.py_docs.md": "e131d0833ef33adec8bb7446826e98a1e7bd6f63203d2e9059270e87b05087f2",
+    "test/test_ADX.py_kw.md": "74d3a96667c32b40a93df5117c63e7016cae0965685648d5681c1ad0de571219",
+    "test/test_McGinleyDynamic.py_docs.md": "f6c106ec75febd2dbcb80d96f99b8815f857cb17e90836373290741d6a800379",
+    "test/test_McGinleyDynamic.py_kw.md": "6518a67c7cf21e929c3f63178c0cd056045b5b48aa5a2dd2dae61d954e463cb7",
+    "test/test_DonchianChannels.py_docs.md": "796d08922a9f529c4f6bada603434cf4cce2b1b6b1205e1ce4144fd5076be650",
+    "test/test_DonchianChannels.py_kw.md": "e935a2d256b12589a29e23dd235044ea16b4071c9cf0557d4c6557ab4ad97621",
+    "test/test_ROC.py_docs.md": "b15885300354aff8b3a97e4fa8e6b5ec868eea8ce02daebfd71fa2fe65972159",
+    "test/test_ROC.py_kw.md": "b15556ce332f89b0c4b041cd159c5506c7c29d75deb52a7ab25d14af2869ec5f",
+    "test/test_UO.py_docs.md": "5684e40c101c93737976c97d64b8df76fef49d3a35673b90f5c4f32a6cafb9b0",
+    "test/test_UO.py_kw.md": "2561c7d48722d12b867514f7c037d76d0ef9938e58e2b34d918a4558d6058385",
+    "test/test_MeanDev.py_docs.md": "19a78cdc0f49af6cb4292870d99c50f4882510c427421bf80092797937dfd74b",
+    "test/test_MeanDev.py_kw.md": "539d36cb0a46acf003a6c716b7c52794950312b9697855eddf1646647e1a41f4",
+    "test/test_BOP.py_docs.md": "797f530e0541fa0da8750bb88202f56909ff4cbe8cc4e52a16c4e30be06b3ac9",
+    "test/test_BOP.py_kw.md": "78abbd515e826c64b78bfb9fe2e9f62550c468024b0a46affd96bf5c09976bc7",
+    "test/test_T3.py_docs.md": "5f6ff0aa1c0343388426206c95272a3b4e3faab3a18a8c38ddee9e6e3b51de31",
+    "test/test_T3.py_kw.md": "e0232a625d055156d35b7c8ba3fd042cb243bbcfa45854d9261777acd6e14007",
+    "test/test_SMMA.py_docs.md": "82fb99a1768a3c1372bedd8a5c3f5fdf2b3996a68dd1a6d0c50111b507c17d72",
+    "test/test_SMMA.py_kw.md": "7dcbbe91a7fc55384c2f1fcd5fd14c30acb179662cf93bc05de30d6b3cd6f224",
+    "test/test_WMA.py_docs.md": "15b42d35b029be95967eafbb88b8f531c12c78470474a08e7aaa4f5efdf4270c",
+    "test/test_WMA.py_kw.md": "29b54a738ad01a4547e6f31cf2e218b5ebdea37424e52122d23996c92b284115",
+    "test/test_ATR.py_docs.md": "e5b02734221b2d784a7076aa2cf99584f91b57eff0f3780a1bc232e989af12fd",
+    "test/test_ATR.py_kw.md": "ca66d0a0df0332e8c9014ecfa4041d6646dbeefcc29cbf400e7337df2906694e",
+    "test/test_indicator_util.py_docs.md": "b26696dde1c3e8aa15d16e5f58ed81af6e9978f8b5578c71f8be7f979e3baa86",
+    "test/test_indicator_util.py_kw.md": "0d6eac36a0a01456a7045e20851817496ff6a9495e3d307eec0f62f2bb1f4270",
+    "test/test_MACD.py_docs.md": "411185f9cd8f906fb2fccedbc60676702fae76eaa4081377c88099b0a9b27f4f",
+    "test/test_MACD.py_kw.md": "ebbb3368fe8f732594e6d6af50f815e331c4ab76e41cf302a9b31c6be2985271",
+    ".github/dependabot.yml_docs.md": "f06f8af7f86fb8882372d8e555e0691c3649c7e41388bd70ddc4a40515f43b98",
+    ".github/dependabot.yml_kw.md": "05c32765089f2097f09f64217f846f027fafeb9698e5cae113870698431a75aa",
+    ".github/workflows/unit_testing.yml_docs.md": "d7f16efa8e39baa3e8c0f2ba78eb9d08e7c58a9642ff4a3438c9e20f38a51795",
+    ".github/workflows/unit_testing.yml_kw.md": "239795d18c96ed76584081476231725b15c42ff19a1392222071e24d18efbf7f",
+    ".github/workflows/release.yml_docs.md": "fa6d59d097d0caf35e915f59499354557d0a9375ac42c7fe1955ff61442e6e3c",
+    ".github/workflows/release.yml_kw.md": "36103bdbf89d536277a19bfbe0cb324a0f920d57be0dd0411816a4215a953235"
+  }
+}
